@@ -18,8 +18,7 @@
   "auto_indent": "none",
   "auto_install_extensions": {
     "html": true,
-    "tokyo-night": true,
-    "vscode-dark-modern": true
+    "vscode-dark-modern": true,
   },
   "bottom_dock_layout": "full",
   "buffer_font_family": "Consolas",
@@ -96,7 +95,7 @@
     "font_family": "Consolas",
     "starts_open": true,
   },
-  "theme": "Tokyo Night",
+  "theme": "VSCode Dark Modern",
   "title_bar": {
     "show_branch_status_icon": true,
   },
