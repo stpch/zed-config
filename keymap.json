@@ -7,15 +7,69 @@
 // from the command palette.
 [
   {
-    "context": "Workspace",
+    "context": "Editor",
     "bindings": {
-      // "shift shift": "file_finder::Toggle"
+      "alt-§": "editor::ToggleBlockComments",
     },
   },
   {
-    "context": "Editor && vim_mode == insert",
+    "context": "Editor",
     "bindings": {
-      // "j k": "vim::NormalBefore"
+      "alt-enter": "editor::ToggleCodeActions",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "§": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "alt-shift-a": "editor::ToggleBlockComments",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-.": "editor::ToggleCodeActions",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-§": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-k ctrl-§": "editor::ToggleBlockComments",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-k ctrl-c": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
     },
   },
 ]
