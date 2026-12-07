@@ -34,6 +34,7 @@
   "gutter": {
     "folds": false,
   },
+  "inline_code_actions": false,
   "languages": {
     "JavaScript": {
       "code_actions_on_format": {
