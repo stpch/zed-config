@@ -18,6 +18,8 @@
   "auto_indent": "none",
   "auto_install_extensions": {
     "html": true,
+    "tokyo-night": true,
+    "vscode-dark-modern": true
   },
   "bottom_dock_layout": "full",
   "buffer_font_family": "Consolas",
@@ -52,6 +54,7 @@
   },
   "middle_click_paste": false,
   "minimap": {
+    "display_in": "all_editors",
     "show": "always",
   },
   "mouse_wheel_zoom": true,
@@ -93,7 +96,7 @@
     "font_family": "Consolas",
     "starts_open": true,
   },
-  "theme": "Ayu Dark",
+  "theme": "Tokyo Night",
   "title_bar": {
     "show_branch_status_icon": true,
   },
