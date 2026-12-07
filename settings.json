@@ -21,7 +21,6 @@
   },
   "bottom_dock_layout": "full",
   "buffer_font_family": "Consolas",
-  "buffer_font_size": 15,
   "collaboration_panel": {
     "button": false,
   },
@@ -71,7 +70,6 @@
       "show": "never",
     },
   },
-  "proxy": "",
   "scroll_beyond_last_line": "off",
   "search": {
     "button": false,
@@ -93,13 +91,11 @@
     "blinking": "on",
     "default_height": 400.0,
     "font_family": "Consolas",
-    "shell": "system",
     "starts_open": true,
   },
   "theme": "Ayu Dark",
   "title_bar": {
     "show_branch_status_icon": true,
   },
-  "ui_font_size": 16,
   "wrap_guides": [80],
 }
