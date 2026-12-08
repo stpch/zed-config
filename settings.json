@@ -68,7 +68,12 @@
   "ssh_connections": [
     {
       "host": "coder.dev",
-      "args": [],
+      "port_forwards": [
+        { "local_port": 3000, "remote_port": 3000 },
+        { "local_port": 8888, "remote_port": 8888 },
+        { "local_port": 8889, "remote_port": 8889 },
+        { "local_port": 16322, "remote_port": 16322 },
+      ],
       "projects": [
         {
           "paths": ["/home/codeak/projects/fxtb-ebanking-mfe-bundle"],
