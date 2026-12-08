@@ -23,6 +23,9 @@
   },
   "bottom_dock_layout": "full",
   "buffer_font_family": "Consolas",
+  "code_actions_on_format": {
+    "source.fixAll.eslint": true,
+  },
   "collaboration_panel": {
     "button": false,
   },
@@ -36,23 +39,6 @@
     "folds": false,
   },
   "inline_code_actions": false,
-  "languages": {
-    "JavaScript": {
-      "code_actions_on_format": {
-        "source.fixAll.eslint": true,
-      },
-    },
-    "TSX": {
-      "code_actions_on_format": {
-        "source.fixAll.eslint": true,
-      },
-    },
-    "TypeScript": {
-      "code_actions_on_format": {
-        "source.fixAll.eslint": true,
-      },
-    },
-  },
   "middle_click_paste": false,
   "minimap": {
     "display_in": "all_editors",
