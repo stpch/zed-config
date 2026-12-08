@@ -7,102 +7,119 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "auto_install_extensions": {
+    "html": true,
+    "biome": true,
+    "vscode-dark-modern": true
+  },
   "agent": {
     "dock": "right",
     "favorite_models": [],
     "model_parameters": [],
     "threads_sidebar": {
-      "position": "right",
-    },
+      "position": "right"
+    }
   },
   "auto_indent": "none",
-  "auto_install_extensions": {
-    "biome": true,
-    "html": true,
-    "vscode-dark-modern": true,
-  },
   "bottom_dock_layout": "full",
   "buffer_font_family": "Consolas",
   "code_actions_on_format": {
-    "source.fixAll.eslint": true,
+    "source.fixAll.eslint": true
   },
   "collaboration_panel": {
-    "button": false,
+    "button": false
   },
   "disable_ai": true,
   "format_on_save": "on",
   "git_panel": {
     "commit_editor": "collapsed",
     "entry_primary_click_action": "file_diff",
-    "starts_open": true,
+    "starts_open": true
   },
   "gutter": {
-    "folds": false,
+    "folds": false
   },
   "inline_code_actions": false,
   "middle_click_paste": false,
   "minimap": {
     "display_in": "all_editors",
-    "show": "always",
+    "show": "always"
   },
   "mouse_wheel_zoom": true,
   "outline_panel": {
-    "button": false,
+    "button": false
   },
   "project_panel": {
     "auto_fold_dirs": false,
     "auto_reveal_entries": false,
     "diagnostic_badges": true,
-    "default_width": 300.0,
+    "default_width": 300,
     "dock": "left",
     "git_status": true,
     "git_status_indicator": true,
     "indent_guides": {
-      "show": "never",
-    },
+      "show": "never"
+    }
   },
   "scroll_beyond_last_line": "off",
   "search": {
-    "button": false,
+    "button": false
   },
   "ssh_connections": [
     {
       "host": "coder.dev",
       "port_forwards": [
-        { "local_port": 3000, "remote_port": 3000 },
-        { "local_port": 8888, "remote_port": 8888 },
-        { "local_port": 8889, "remote_port": 8889 },
-        { "local_port": 16322, "remote_port": 16322 },
+        {
+          "local_port": 3000,
+          "remote_port": 3000
+        },
+        {
+          "local_port": 8888,
+          "remote_port": 8888
+        },
+        {
+          "local_port": 8889,
+          "remote_port": 8889
+        },
+        {
+          "local_port": 16322,
+          "remote_port": 16322
+        }
       ],
       "projects": [
         {
-          "paths": ["/home/codeak/projects/fxtb-ebanking-mfe-bundle"],
-        },
-      ],
-    },
+          "paths": [
+            "/home/codeak/projects/fxtb-ebanking-mfe-bundle"
+          ]
+        }
+      ]
+    }
   ],
   "status_bar": {
     "active_encoding_button": "enabled",
-    "line_endings_button": true,
+    "line_endings_button": true
   },
   "tab_bar": {
-    "show_nav_history_buttons": false,
+    "show_nav_history_buttons": false
   },
   "tabs": {
-    "git_status": true,
+    "git_status": true
   },
   "telemetry": {
-    "anthropic_retention": true,
+    "anthropic_retention": true
   },
   "terminal": {
     "blinking": "on",
-    "default_height": 400.0,
+    "default_height": 400,
     "font_family": "Consolas",
-    "starts_open": true,
+    "starts_open": true
   },
   "theme": "VSCode Dark Modern",
   "title_bar": {
-    "show_branch_status_icon": true,
+    "show_branch_status_icon": true
   },
-  "wrap_guides": [80],
+  "wrap_guides": [
+    80
+  ]
+
 }
