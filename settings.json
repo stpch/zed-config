@@ -17,6 +17,7 @@
   },
   "auto_indent": "none",
   "auto_install_extensions": {
+    "biome": true,
     "html": true,
     "vscode-dark-modern": true,
   },
@@ -77,6 +78,17 @@
   "search": {
     "button": false,
   },
+  "ssh_connections": [
+    {
+      "host": "coder.dev",
+      "args": [],
+      "projects": [
+        {
+          "paths": ["/home/codeak/projects/fxtb-ebanking-mfe-bundle"],
+        },
+      ],
+    },
+  ],
   "status_bar": {
     "active_encoding_button": "enabled",
     "line_endings_button": true,
