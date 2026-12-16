@@ -19,6 +19,7 @@
   "auto_install_extensions": {
     "biome": true,
     "html": true,
+    "toml": true,
     "vscode-dark-modern": true,
   },
   "bottom_dock_layout": "full",
@@ -69,15 +70,38 @@
   "ssh_connections": [
     {
       "host": "coder.dev",
-      "port_forwards": [
-        { "local_port": 3000, "remote_port": 3000 },
-        { "local_port": 8888, "remote_port": 8888 },
-        { "local_port": 8889, "remote_port": 8889 },
-        { "local_port": 16322, "remote_port": 16322 },
-      ],
+      "args": [],
       "projects": [
         {
+          "paths": ["/home/codeak/projects/digitrade-processor"],
+        },
+        {
           "paths": ["/home/codeak/projects/fxtb-ebanking-mfe-bundle"],
+        },
+        {
+          "paths": ["/home/codeak/projects/pol-core-ui-lib"],
+        },
+      ],
+      "port_forwards": [
+        {
+          "local_port": 3000,
+          "remote_port": 3000,
+        },
+        {
+          "local_port": 6006,
+          "remote_port": 6006,
+        },
+        {
+          "local_port": 8888,
+          "remote_port": 8888,
+        },
+        {
+          "local_port": 8889,
+          "remote_port": 8889,
+        },
+        {
+          "local_port": 16322,
+          "remote_port": 16322,
         },
       ],
     },
