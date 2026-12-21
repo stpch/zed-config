@@ -1,0 +1,80 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "bindings": {
+      "alt-shift-s": "editor::SortLinesCaseInsensitive",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-enter": "editor::ToggleCodeActions",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-§": "editor::ToggleBlockComments",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "§": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "alt-shift-a": "editor::ToggleBlockComments",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-.": "editor::ToggleCodeActions",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-k ctrl-c": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-k ctrl-§": "editor::ToggleBlockComments",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-§": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+    },
+  },
+]
