@@ -21,6 +21,7 @@
     "html": true,
     "toml": true,
     "vscode-dark-modern": true,
+    "xml": true,
   },
   "bottom_dock_layout": "full",
   "buffer_font_family": "Consolas",
