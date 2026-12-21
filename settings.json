@@ -88,8 +88,16 @@
           "remote_port": 3000,
         },
         {
+          "local_port": 4001,
+          "remote_port": 4001,
+        },
+        {
           "local_port": 6006,
           "remote_port": 6006,
+        },
+        {
+          "local_port": 8088,
+          "remote_port": 8088,
         },
         {
           "local_port": 8888,
