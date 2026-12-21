@@ -25,7 +25,6 @@
   },
   "bottom_dock_layout": "full",
   "buffer_font_family": ".ZedMono",
-  "buffer_font_fallbacks": [".ZedMono"],
   "code_actions_on_format": {
     "source.fixAll.eslint": true,
   },
@@ -44,6 +43,13 @@
     "folds": false,
   },
   "inline_code_actions": false,
+  "lsp": {
+    "biome": {
+      "settings": {
+        "require_config_file": true,
+      },
+    },
+  },
   "middle_click_paste": false,
   "minimap": {
     "display_in": "all_editors",
@@ -139,5 +145,10 @@
   "title_bar": {
     "show_branch_status_icon": true,
   },
-  "wrap_guides": [80],
+  "wrap_guides": [
+    80
+  ],
+  "buffer_font_fallbacks": [
+    ".ZedMono"
+  ],
 }

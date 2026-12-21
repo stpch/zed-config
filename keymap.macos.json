@@ -7,11 +7,6 @@
 // from the command palette.
 [
   {
-    "bindings": {
-      "alt-shift-s": "editor::SortLinesCaseInsensitive",
-    },
-  },
-  {
     "context": "Editor",
     "bindings": {
       "alt-enter": "editor::ToggleCodeActions",
@@ -25,8 +20,14 @@
   },
   {
     "context": "Editor",
-    "bindings": {
-      "§": [
+    "unbind": {
+      "alt-shift-a": "editor::ToggleBlockComments",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "cmd-'": [
         "editor::ToggleComments",
         {
           "advance_downwards": false,
@@ -38,7 +39,30 @@
   {
     "context": "Editor",
     "unbind": {
-      "alt-shift-a": "editor::ToggleBlockComments",
+      "cmd-.": "editor::ToggleCodeActions",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "cmd-k cmd-'": "editor::ToggleBlockComments",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "cmd-shift-f": "editor::Format",
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "cmd-shift-i": "editor::Format",
+    },
+  },
+  {
+    "bindings": {
+      "cmd-shift-s": "editor::SortLinesCaseInsensitive",
     },
   },
   {
@@ -69,6 +93,18 @@
     "context": "Editor",
     "unbind": {
       "ctrl-§": [
+        "editor::ToggleComments",
+        {
+          "advance_downwards": false,
+          "comment_empty_lines": true,
+        },
+      ],
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "§": [
         "editor::ToggleComments",
         {
           "advance_downwards": false,
