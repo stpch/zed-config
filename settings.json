@@ -24,7 +24,8 @@
     "xml": true,
   },
   "bottom_dock_layout": "full",
-  "buffer_font_family": "Consolas",
+  "buffer_font_family": ".ZedMono",
+  "buffer_font_fallbacks": [".ZedMono"],
   "code_actions_on_format": {
     "source.fixAll.eslint": true,
   },
