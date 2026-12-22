@@ -36,7 +36,7 @@
   "git_panel": {
     "commit_editor": "collapsed",
     "entry_primary_click_action": "file_diff",
-    "group_by": "none",
+    "group_by": "staging",
     "starts_open": true,
   },
   "gutter": {
