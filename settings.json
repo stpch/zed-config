@@ -81,46 +81,57 @@
       "args": [],
       "projects": [
         {
-          "paths": ["/home/codeak/projects/digitrade-processor"],
+          "paths": [
+            "/home/codeak/projects/biome-config-toolbox"
+          ]
         },
         {
-          "paths": ["/home/codeak/projects/fxtb-ebanking-mfe-bundle"],
+          "paths": [
+            "/home/codeak/projects/digitrade-processor"
+          ]
         },
         {
-          "paths": ["/home/codeak/projects/pol-core-ui-lib"],
+          "paths": [
+            "/home/codeak/projects/fxtb-ebanking-mfe-bundle"
+          ]
         },
+        {
+          "paths": [
+            "/home/codeak/projects/pol-core-ui-lib"
+          ]
+        }
       ],
       "port_forwards": [
         {
           "local_port": 3000,
-          "remote_port": 3000,
+          "remote_port": 3000
         },
         {
           "local_port": 4001,
-          "remote_port": 4001,
+          "remote_port": 4001
         },
         {
           "local_port": 6006,
-          "remote_port": 6006,
+          "remote_port": 6006
         },
         {
           "local_port": 8088,
-          "remote_port": 8088,
+          "remote_port": 8088
         },
         {
           "local_port": 8888,
-          "remote_port": 8888,
+          "remote_port": 8888
         },
         {
           "local_port": 8889,
-          "remote_port": 8889,
+          "remote_port": 8889
         },
         {
           "local_port": 16322,
-          "remote_port": 16322,
-        },
-      ],
-    },
+          "remote_port": 16322
+        }
+      ]
+    }
   ],
   "status_bar": {
     "active_encoding_button": "enabled",
