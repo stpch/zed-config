@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "use_auto_surround": true,
   "agent": {
     "dock": "right",
     "favorite_models": [],
@@ -19,6 +20,7 @@
   "auto_install_extensions": {
     "biome": true,
     "html": true,
+    "just": true,
     "toml": true,
     "vscode-dark-modern": true,
     "xml": true,
@@ -52,11 +54,9 @@
     "rust-analyzer": {
       "initialization_options": {
         "rustfmt": {
-          "extraArgs": [
-            "+nightly"
-          ]
-        }
-      }
+          "extraArgs": ["+nightly"],
+        },
+      },
     },
   },
   "middle_click_paste": false,
@@ -90,62 +90,52 @@
       "args": [],
       "projects": [
         {
-          "paths": [
-            "/home/codeak/projects/biome-config-toolbox"
-          ]
+          "paths": ["/home/codeak/projects/biome-config-toolbox"],
         },
         {
-          "paths": [
-            "/home/codeak/projects/biome-config-toolbox-old"
-          ]
+          "paths": ["/home/codeak/projects/biome-config-toolbox-old"],
         },
         {
-          "paths": [
-            "/home/codeak/projects/digitrade-processor"
-          ]
+          "paths": ["/home/codeak/projects/digitrade-processor"],
         },
         {
-          "paths": [
-            "/home/codeak/projects/fxtb-ebanking-mfe-bundle"
-          ]
+          "paths": ["/home/codeak/projects/fxtb-ebanking-mfe-bundle"],
         },
         {
-          "paths": [
-            "/home/codeak/projects/pol-core-ui-lib"
-          ]
-        }
+          "paths": ["/home/codeak/projects/pol-core-ui-lib"],
+        },
       ],
       "port_forwards": [
         {
           "local_port": 3000,
-          "remote_port": 3000
+          "remote_port": 3000,
         },
         {
           "local_port": 4001,
-          "remote_port": 4001
+          "remote_port": 4001,
         },
         {
           "local_port": 6006,
-          "remote_port": 6006
+          "remote_port": 6006,
         },
         {
           "local_port": 8088,
-          "remote_port": 8088
+          "remote_port": 8088,
         },
         {
           "local_port": 8888,
-          "remote_port": 8888
+          "remote_port": 8888,
         },
         {
           "local_port": 8889,
-          "remote_port": 8889
+          "remote_port": 8889,
         },
         {
           "local_port": 16322,
-          "remote_port": 16322
-        }
-      ]
-    }
+          "remote_port": 16322,
+        },
+      ],
+    },
   ],
   "status_bar": {
     "active_encoding_button": "enabled",
@@ -170,11 +160,5 @@
   "title_bar": {
     "show_branch_status_icon": true,
   },
-  "wrap_guides": [
-    80
-  ],
-  "use_auto_surround": true,
-  "buffer_font_fallbacks": [
-    ".ZedMono"
-  ],
+  "wrap_guides": [80],
 }
